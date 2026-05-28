@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .class{
+            background-color:green ;
+
+        }
+        .class2{
+            background-color:red ;
+
+        }
+        .class3{
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+     <h1 style= " display:flex; justify-content: center; align-items: center;">cities</h1>
+    <p style="display: flex; align-items: center; justify-content: center;">This is the three beatiful cities were we can buy all the things,and everthing will avalible live peacefully.</p>
+   <div style="display: flex;">
+    <div style="margin-top: 100px;" >
+        <img  id="city-img" src="hydra.jpg">
+    </div>
+    <div style="margin-left:200px; margin-top: 50px;">
+        <button id="hyd" onclick="one()">hyderbad</button>
+        <button id="vizag" onclick="two()">vizag</button>
+        <button id="mumbai" onclick="three()">mumbai</button>
+        <p id="city-text"></p>
+    </div>
+    </div>
+</body> 
+<script>
+let para=document.getElementById("city-para");
+let para2=document.getElementById("para2");
+let para3=document.getElementById("para3");
+let hyd=document.getElementById("hyd");
+let vizag=document.getElementById("vizag");
+let mumbai=document.getElementById("mumbai")
+
+let text = document.getElementById("city-text");
+
+function one(){
+    text.innerText = "Hyderabad is the capital and largest city of Telangana. It is known for Charminar, Golconda Fort, and IT industry.";
+    document.getElementById("city-img").src = "hydra.jpg";
+}
+function two(){
+    text.innerText = "Vizag (Visakhapatnam) is a coastal city known for beaches, shipyard, and scenic beauty.";
+    document.getElementById("city-img").src = "vizag.jpg";
+} 
+
+function three(){
+    text.innerText = "Mumbai is the financial capital of India and home to Bollywood and a huge population.";
+    document.getElementById("city-img").src = "mumbai.webp";
+}  
+
+</script>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para"></p>
+    
+    <input type="text" id="strat" placeholder="Start index">
+    <input type="text" id="remove" placeholder="Remove count">
+    <input type="text" id="add" placeholder="Add value">
+    
+    <button onclick="chnage()">Click</button>
+
+    <script>
+        let a = document.getElementById("para");
+        let array = [1,2,3,4,5,6,7,8,9,0];
+        a.innerHTML = array;
+
+        let strat = document.getElementById("strat");
+        let remove = document.getElementById("remove");
+        let add = document.getElementById("add");
+
+        function chnage() {
+            let first = Number(strat.value);
+            let second = Number(remove.value);
+            let third = add.value;
+
+            array.splice(first, second, third);
+            a.innerHTML = array;
+        }
+    </script>
+</body>
+</html>

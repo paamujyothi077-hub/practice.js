@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <style>
+    body {
+      font-family: Arial;
+    }
+    #box {
+      width: 400px;
+      height: 200px;
+      background: lightgreen;
+      border-radius: 20px;
+      margin-top: 20px;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+ 
+<h1>Weather Condition</h1>
+
+<input type="text" id="city" placeholder="Enter city">
+<button onclick="getWeather()">Enter</button>
+
+<div id="box">
+  <p id="result">Weather display here</p>
+</div>
+
+<script>  
+function getWeather() {
+  let city = document.getElementById("city").value;
+
+  let url = `https://wttr.in/${city}?format=3`;
+
+  fetch(url)
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("result").innerHTML = `${data}`;
+    })
+    .catch(error => {
+      console.log(error);
+      document.getElementById("result").innerHTML = "Error fetching data";
+    });
+}
+</script> 
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Fetch data for API</h1>
+<button id="fetch" onclick="data()">Click</button>
+
+
+
+<script>
+    function data(){
+        fetch("https://jsonplaceholder.typicode.com/users")
+        .then(response => response.json())
+         .then(res => {
+            data = res;
+            hi = JSON.stringify(data);
+            console.log(hi);
+        })
+        .catch(error => console.log(error));
+    } 
+
+</script>
+</body>
+</html>

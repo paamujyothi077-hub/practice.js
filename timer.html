@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div>
+    <button id="btn1" onclick="one()">start</button>
+    <button id="btn2" onclick="two()">stop</button>
+    <button id="btn3" onclick="three()">reset</button>
+    <button id="btn4" onclick="four()">reverse</button>
+   </div>
+   <h1 id="head"></h1> 
+   <script>
+    let button1=document.getElementById("btn1");    
+    let button2=document.getElementById("btn2");
+    let button3=document.getElementById("btn3");
+    let button4=document.getElementById("btn4");
+    let head=document.getElementById("head");
+    let a=0;
+    let timer;
+    
+    function one(){
+      timer =setInterval(function(){
+        a=a+1;
+        head.innerText=a;
+      },1000);
+    }
+    function two(){
+        clearInterval(timer);
+    }
+    function three(){
+       clearInterval(timer);
+       a=0; 
+       head.innerText=a;
+    }
+    function four(){
+        clearInterval(timer);
+        timer = setInterval(function(){
+            a = a - 1;
+            head.innerHTML = a;
+        },2000);
+
+        
+    }
+  
+   </script>
+</body>
+</html>

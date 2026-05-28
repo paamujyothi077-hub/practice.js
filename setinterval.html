@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <centre>
+    <img src="https://freerangestock.com/sample/59646/bomb-boom-indicates-caution-explode-and-explosive.jpg" style="height:200px ; width: 200px;">
+    </centre>
+       <input type="text" id="hey">
+         <div >
+        <h1 id="new"></h1>
+          </div>
+    <script>
+          let start=document.getElementById("hey");
+          let stop=document.getElementById("new");
+          a = 0; 
+          function jyo(){          
+            a = a+1;
+            stop.innerHTML = a;  
+          }
+          let b = setInterval(jyo, 1000);
+
+          start.addEventListener("input",function(){
+            if(a > 0 && start.value === "5") {
+                stop.textContent = "defused";
+                clearInterval(b);         
+            }
+        
+        
+        }); 
+          
+    </script>
+</body>
+</html> 

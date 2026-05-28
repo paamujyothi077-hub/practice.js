@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listeners</title>
+</head>
+<body>
+    <!-- 1. Added the ID "btn" so the script can find this element -->
+    <input type="text" id="btn" placeholder="Type something and press Enter">
+
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("keydown", function(event) {
+        console.log(event.key);
+
+       });
+      let btn1 = document.getElementById("btn1");
+       btn.addEventListener("keyup", function(event) {
+        console.log(event.key);
+
+       });
+       let btn2 = document.getElementById("btn2");
+       btn.addEventListener("mouseover", function(event) {
+        console.log(event.key);
+
+       });
+       let btn3 = document.getElementById("btn3");
+       btn.addEventListener("click", function(event) {
+        console.log(event.key);
+
+       });
+       let btn4 = document.getElementById("btn4");
+       btn.addEventListener("ondblclick",function(event) {
+        console.log(event.key);
+       });
+    
+    
+
+    </script>
+</body>
+</html>
